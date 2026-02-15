@@ -1,0 +1,289 @@
+$blue: #192252;
+$grey: #848fac;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+nav {
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  .links {
+    display: flex;
+  }
+
+  a {
+    text-decoration: none;
+    font-size: 18px;
+    transition: color 0.3s;
+  }
+}
+button {
+  padding: 10px 20px;
+  border: none;
+  cursor: pointer;
+  font-size: 18px;
+  border-radius: 4px;
+}
+
+.sec1 {
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+}
+.left_sec1 {
+  width: 42%;
+}
+.left_sec1 {
+  h1 {
+    font-size: 50px;
+    color: $blue;
+    font-weight: 600;
+    margin-top: 100px;
+  }
+  p {
+    color: $grey;
+    font-size: 20px;
+    line-height: 30px;
+    width: 80%;
+    margin: 20px 0px;
+  }
+}
+
+p {
+  color: $grey;
+  font-size: 20px;
+  line-height: 30px;
+  width: 80%;
+  margin: 20px 0px;
+}
+.left_btn1 {
+  padding: 10px 20px;
+  background-color: #0e1734;
+  color: white;
+  margin-top: 40px;
+}
+.right_sec1 {
+  display: flex;
+  gap: 40px;
+}
+.down {
+  margin-top: 50px;
+}
+.sec2 {
+  padding: 20px 5%;
+  display: flex;
+  justify-content: space-between;
+  gap: 200px;
+}
+.right_sec2 {
+  h2 {
+    font-size: 40px;
+    color: $blue;
+    width: 80%;
+    margin: 20px 0px;
+    padding-top: 40px;
+  }
+  p {
+    color: $grey;
+    font-size: 18px;
+    margin-bottom: 20px;
+    width: 70%;
+    line-height: 24px;
+  }
+}
+
+.btn_sec2 {
+  padding: 10px 20px;
+  background-color: #0e1734;
+  color: white;
+  margin-top: 40px;
+}
+.top_sec3 {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 50px;
+}
+.bottom_sec3 {
+  display: flex;
+  justify-content: space-between;
+  gap: 100px;
+  margin-top: 50px;
+}
+.sec3 {
+  padding: 20px 5%;
+}
+.top_sec3 h3 {
+  font-size: 40px;
+  color: $blue;
+  margin-top: 50px;
+}
+.bottom_sec3 h3 {
+  font-size: 40px;
+  color: $blue;
+  margin-top: 50px;
+}
+.top_sec3 p {
+  color: $grey;
+  font-size: 18px;
+  width: 60%;
+  margin: 20px 0px;
+}
+.bottom_sec3 p {
+  color: $grey;
+  font-size: 18px;
+  width: 60%;
+  margin: 20px 0px;
+}
+.houses {
+  display: flex;
+  justify-content: space-between;
+}
+.sec4 {
+  padding: 20px 5%;
+}
+.sec4 h2 {
+  font-size: 40px;
+  text-align: center;
+}
+.explore {
+  padding: 10px 20px;
+  background-color: #0e1734;
+  color: white;
+  display: block;
+  margin: 20px auto;
+}
+.room {
+  font-size: 18px;
+  color: $grey;
+  text-align: center;
+  width: 40%;
+  margin: 20px auto;
+}
+.home h4 {
+  font-size: 24px;
+  margin: 20px 0px;
+}
+.home p {
+  color: $grey;
+  font-size: 18px;
+  width: 85%;
+}
+.learn {
+  color: #424f7b;
+  font-size: 18px;
+  padding-top: 40px;
+}
+.choose {
+  width: 580px;
+  height: 100px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+  margin: 20px 0px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+}
+.arrow {
+  width: 24px;
+  height: 24px;
+}
+.sec5 {
+  padding: 60px 5%;
+  display: flex;
+  justify-content: space-between;
+}
+.left_sec5 {
+  width: 50%;
+  margin-top: 40px;
+}
+.start {
+  font-size: 20px;
+  color: #424f7b;
+}
+.left_sec5 h3 {
+  color: #192252;
+  font-size: 40px;
+}
+.left_sec5 p {
+  font-size: 18px;
+  color: $grey;
+  width: 60%;
+  margin: 30px 0px;
+}
+.btn1_sec5 {
+  padding: 10px 20px;
+  color: white;
+  background-color: #0e1734;
+  border: none;
+}
+.btn2_sec5 {
+  padding: 10px 20px;
+  color: #0e1734;
+  border: none;
+  margin-left: 10px;
+}
+.sec6 {
+  padding: 50px 20%;
+  text-align: center;
+}
+.sec6 h2 {
+  font-size: 40px;
+  text-align: center;
+}
+.sec6 p {
+  color: $grey;
+  font-size: 18px;
+  width: 72%;
+  margin: 0 auto;
+  line-height: 24px;
+}
+.girl {
+  margin: 30px 0px;
+}
+.sec6 h6 {
+  font-size: 24px;
+  color: #192252;
+  margin: 20px 0px;
+}
+footer {
+  background-color: #0b265a;
+  color: white;
+  padding: 50px 5%;
+}
+.foot {
+  display: flex;
+}
+.rows {
+  display: flex;
+  justify-content: space-between;
+  gap: 140px;
+}
+.icons h6 {
+  font-size: 40px;
+}
+.icons p {
+  font-size: 18px;
+  width: 44%;
+  margin: 20px 0px;
+  line-height: 24px;
+}
+.icon {
+  display: flex;
+  gap: 20px;
+}
+.row h6 {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+.row p {
+  font-size: 18px;
+  line-height: 28px;
+}
+.icons {
+  margin-right: 150px;
+}
